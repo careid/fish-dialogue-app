@@ -1,0 +1,1 @@
+Basic fish chat dialogue implementation with a simple UI. The fish responds with random pre-defined messages. Uses existing React+TypeScript setup, no additional dependencies needed.
